@@ -1,0 +1,12 @@
+﻿WordPress migration;Evidence;Owner;Decision;Retest
+Back up files and database;;;;
+Test restore;;;;
+Map old and new URLs;;;;
+Check licences;;;;
+Pair translations;;;;
+Test redirects;;;;
+Check hreflang and canonicals;;;;
+Test forms in every language;;;;
+Check analytics;;;;
+Approve rollback plan;;;;
+Check sitemap after launch;;;;
